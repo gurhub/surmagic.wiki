@@ -1,5 +1,6 @@
 # Welcome to the _surmagic_ wiki!
 
-* [Troubleshooting](https://github.com/gurhub/surmagic/wiki/Troubleshooting)
-* [Common Issues](https://github.com/gurhub/surmagic/wiki/Common-Issues)
+- [Installing](https://github.com/gurhub/surmagic/wiki/Installing-surmagic)
+- [Troubleshooting](https://github.com/gurhub/surmagic/wiki/Troubleshooting)
+- [Common Issues](https://github.com/gurhub/surmagic/wiki/Common-Issues)
 
