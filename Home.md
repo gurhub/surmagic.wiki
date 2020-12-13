@@ -1,5 +1,8 @@
 # Welcome to the _surmagic_ wiki!
 
+* [Troubleshooting](https://github.com/gurhub/surmagic/wiki/Troubleshooting)
+* [Common Issues](https://github.com/gurhub/surmagic/wiki/Common-Issues)
+
 ## Troubleshooting
 
 ### Error message
@@ -13,3 +16,5 @@ Does command work on a different Mac, but not on yours? Please fill the _Bug Rep
 ### Have you tried turning it off and on again?
 
 As funny as it sounds, sometimes restarting your Mac helps.
+
+
