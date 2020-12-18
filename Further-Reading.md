@@ -1,6 +1,6 @@
 # Further Reading
 
-## Advantages in comparison with the FAT Framework Approach:
+## Advantages on the XCFramework, comparison with the FAT Framework Approach:
 
 * Packing dependencies under all target platforms and architectures into one single bundle from the box
 
