@@ -9,7 +9,7 @@ It's a standard Plist (XML) file.
   <key>framework</key>
   <string>_FRAMEWORK_NAME_HERE_</string>
   <key>targets</key>
-  <array>
+  **<array>**
     <dict>
       <key>sdk</key>
       <string>_TARGET_OS_HERE_</string>
@@ -21,7 +21,7 @@ It's a standard Plist (XML) file.
     ...
     ...
     ...
-  </array>
+  **</array>**
 </dict>
 ```
 
