@@ -5,7 +5,7 @@ After setting up your directory, and filling mandatory parameters in the [Surfil
 ```
 surmagic xcf
 ```
-command to create an XCFramework. That's it.
+command to create an XCFramework. That's it. There are other commands too. Please keep reading.
 
 ## All Available Commands and Options
 
@@ -19,6 +19,9 @@ OPTIONS:
 SUBCOMMANDS:
   init                    Creates the mandatory directory (surmagic) and files.
   xcf (default)           Creates an XCFramework via Surfile.
+  env                     To use while creating an issue on Github, prints the
+                          user's environment.
+
   See 'surmagic help <subcommand>' for detailed help.
 ```
 
