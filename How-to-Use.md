@@ -9,6 +9,8 @@ command to create an XCFramework. That's it. There are other commands too. Pleas
 
 ## All Available Commands and Options
 
+Use 'surmagic --help' to learn all available commands in the surmagic.
+
 ```
 USAGE: surmagic <subcommand>
 
