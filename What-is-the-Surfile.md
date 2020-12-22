@@ -18,6 +18,9 @@ It's a standard Plist (XML) file.
       <key>scheme</key>
       <string>_SCHEME_NAME_HERE_</string>
     </dict>
+    ...
+    ...
+    ...
   </array>
 </dict>
 ```
