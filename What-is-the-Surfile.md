@@ -37,3 +37,6 @@ It's a standard Plist (XML) file.
 | tvOSSimulator  	| tvOS Simulator  	|
 | watchOS        	| watchOS         	|
 | watchSimulator 	| watch Simulator 	|
+
+
+Check the [Demo project's example](https://github.com/gurhub/surmagic/blob/master/Demo/Surmagic/Surfile).
