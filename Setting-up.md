@@ -2,14 +2,14 @@
 
 Open the desired terminal application and enter inside of your project directory's root: 
 
-```
-cd [path-on-your-disk]/your-project
+```bash
+$ cd [path-on-your-disk]/your-project
 ```
 
 Use the command below to create the necessary _surmagic_ directory and files.
 
-``` 
-surmagic init
+```bash
+$ surmagic init
 ``` 
 
 This will create a surmagic directory and a Surfile like below:
