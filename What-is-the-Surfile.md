@@ -2,7 +2,7 @@
 
 It's a standard Plist (XML) file.
 
-```
+```xml
 <dict>
   <key>output_path</key>
   <string>_OUTPUT_DIRECTORY_NAME_HERE_</string>
