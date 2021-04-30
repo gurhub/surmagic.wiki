@@ -2,6 +2,6 @@
 
 Use the command below to uninstall surmagic from your bash:
 
-```
-brew uninstall surmagic
+```bash
+$ brew uninstall surmagic
 ```
