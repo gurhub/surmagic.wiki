@@ -2,8 +2,8 @@
 
 After [setting up your directory](https://github.com/gurhub/surmagic/wiki/Setting-up), and filling mandatory parameters in the [Surfile](https://github.com/gurhub/surmagic/wiki/What-is-the-Surfile) you can simply use:
 
-```
-surmagic xcf
+```bash
+$ surmagic xcf
 ```
 command to create an XCFramework. That's it. There are other commands too. Please keep reading.
 
@@ -11,7 +11,7 @@ command to create an XCFramework. That's it. There are other commands too. Pleas
 
 Use 'surmagic --help' to learn all available commands in the surmagic.
 
-```
+```bash
 USAGE: surmagic <subcommand>
 
 OPTIONS:
@@ -31,9 +31,9 @@ SUBCOMMANDS:
 
 Surmagic contains several command-line tools, e.g. **surmagic xcf** or **surmagic init**. To pass parameters to these tools, append the option names and values as you would for a normal shell command:
 
-```
-surmagic [tool] --[option] --[option] ...∞
+```bash
+$ surmagic [tool] --[option] --[option] ...∞
 
-surmagic init
-surmagic xcf --verbose
+$ surmagic init
+$ surmagic xcf --verbose
 ```
