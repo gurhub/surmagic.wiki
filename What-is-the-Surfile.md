@@ -24,9 +24,9 @@ It's a standard Plist (XML) file.
       <key>scheme</key>
       <string>_SCHEME_NAME_HERE_</string>
     </dict>
-    ...
-    ...
-    ...
+     <!--
+       Remove this comment and add more targets for Simulators and the Devices.
+      -->
   </array>
 </dict>
 ```
