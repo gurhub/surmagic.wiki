@@ -1,5 +1,11 @@
 # What is the Surfile
 
+The Surfile stores the automation configuration that can be run with surmagic.
+
+The Surfile has to be inside your ./SM directory.
+
+The Surfile is used to configure Surfile. Open it in your favorite text editor, and add desired targets.
+
 It's a standard Plist (XML) file.
 
 ```xml
